@@ -103,7 +103,7 @@ Claude Code 세션이 끝날 때마다 트랜스크립트를 분석해 배운 �
 
 ### bumpist-code — 프론트엔드 표준 배포 CLI (Claude Code 스킬 허브)
 
-Vue · React · Next.js 프론트엔드 공통 규칙과 Claude Code 스킬을 `npx` 한 줄로 프로젝트에 배선하는 오픈소스 CLI입니다. npm에 semver로 배포해 매번 같은 퀄리티로 작업하도록 표준을 고정하며, 실서비스 MVP([re-pin](https://github.com/parksubeom/re-pin)) 부트스트랩으로 Next.js 트랙까지 실전 검증했습니다.
+Vue · React · Next.js 프론트엔드 공통 규칙과 Claude Code 스킬을 `npx` 한 줄로 프로젝트에 배선하는 오픈소스 CLI입니다. npm에 semver로 배포해 매번 같은 퀄리티로 작업하도록 표준을 삼습니다.
 
 <p align="center">
   <a href="https://www.npmjs.com/package/bumpist-code">
